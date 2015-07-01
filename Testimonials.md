@@ -50,7 +50,8 @@ _"I've known Ryan for quite a few years now and he's an excellent developer and 
 _"I've known Ryan for several years and he is one of the sharpest product developers around."_<br>
 -- Levent Gurses
 
-
+_"You have taught me more about the art of programming than anyone else."_<br>
+-- Daniel Ackerman
 
 
 
